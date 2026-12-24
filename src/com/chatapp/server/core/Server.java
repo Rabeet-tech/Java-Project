@@ -12,7 +12,7 @@ import com.chatapp.shared.utils.Config;
 
 public class Server {
     public static void main(String[] args) {
-
+        // server checking
         // Declared outside try so the shutdown hook lambda can capture it
         // as an effectively final reference.
         ServerSocket serverSocket = null;
